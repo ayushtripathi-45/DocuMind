@@ -2,7 +2,7 @@
 
 ### AI-Powered Document Intelligence Platform
 
-Building **DocMind** is a full-stack web application that aims to make understanding and interacting with documents easier through Artificial Intelligence and Retrieval-Augmented Generation (RAG).
+Currently Building **DocMind**  a full-stack web application that aims to make understanding and interacting with documents easier through Artificial Intelligence and Retrieval-Augmented Generation (RAG).
 
 The idea is simple: upload a document, let DocMind process its content, and interact with the information through an AI-powered assistant.
 
